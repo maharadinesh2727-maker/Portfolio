@@ -119,31 +119,6 @@ backToTop?.addEventListener('click', () => {
 updateScrollUI();
 
 // ============================================
-// SCROLL REVEALS
-// ============================================
-document.body.classList.add('reveal-ready');
-
-const revealElements = document.querySelectorAll('[data-reveal]');
-
-if ('IntersectionObserver' in window) {
-  const revealObserver = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('revealed');
-        revealObserver.unobserve(entry.target);
-      }
-    });
-  }, {
-    rootMargin: '0px 0px -8% 0px',
-    threshold: 0.08
-  });
-
-  revealElements.forEach(element => revealObserver.observe(element));
-} else {
-  revealElements.forEach(element => element.classList.add('revealed'));
-}
-
-// ============================================
 // HERO PROJECT PREVIEW
 // ============================================
 const heroPortrait = document.querySelector('.hero-portrait');

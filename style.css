@@ -723,8 +723,8 @@ main {
 }
 
 .reveal {
-  opacity: 0;
-  transform: translateY(16px);
+  opacity: 1;
+  transform: none;
   animation: reveal-in .75s var(--ease) forwards;
   animation-delay: calc(var(--d) * 90ms);
 }
@@ -1718,17 +1718,6 @@ main {
   color: var(--accent);
 }
 
-.reveal-ready [data-reveal] {
-  opacity: 0;
-  transform: translateY(24px);
-  transition: opacity .75s var(--ease), transform .75s var(--ease);
-}
-
-.reveal-ready [data-reveal].revealed {
-  opacity: 1;
-  transform: translateY(0);
-}
-
 @media (max-width: 1120px) {
   :root { --rail-width: 210px; }
   main { padding-inline: 38px; }
@@ -1740,10 +1729,26 @@ main {
 @media (max-width: 900px) {
   :root { --rail-width: 0px; }
 
-  .reveal-ready [data-reveal],
-  .reveal-ready [data-reveal].revealed {
-    opacity: 1;
+  .reveal {
+    opacity: 1 !important;
     transform: none;
+    animation: none;
+  }
+
+  .headline-line > span {
+    transform: none;
+    animation: none;
+  }
+
+  .hero-name {
+    width: auto;
+    border-right: 0;
+    animation: none;
+  }
+
+  .headline-line em::after {
+    transform: scaleX(1);
+    animation: none;
   }
 
   .rail {
