@@ -20,19 +20,23 @@ function currentTheme() {
   return systemPrefersLight.matches ? 'light' : 'dark';
 }
 
-themeToggle.addEventListener('click', () => {
-  const next = currentTheme() === 'dark' ? 'light' : 'dark';
-  document.documentElement.setAttribute('data-theme', next);
-  localStorage.setItem(THEME_KEY, next);
-});
+if (themeToggle) {
+  themeToggle.addEventListener('click', () => {
+    const next = currentTheme() === 'dark' ? 'light' : 'dark';
+    document.documentElement.setAttribute('data-theme', next);
+    localStorage.setItem(THEME_KEY, next);
+  });
+}
 
 // If the visitor never explicitly chose a theme, keep following the
 // system setting live (e.g. their OS switches to dark mode at sunset).
-systemPrefersLight.addEventListener('change', () => {
-  if (!localStorage.getItem(THEME_KEY)) {
-    document.documentElement.removeAttribute('data-theme');
-  }
-});
+if (typeof systemPrefersLight.addEventListener === 'function') {
+  systemPrefersLight.addEventListener('change', () => {
+    if (!localStorage.getItem(THEME_KEY)) {
+      document.documentElement.removeAttribute('data-theme');
+    }
+  });
+}
 
 // ============================================
 // MOBILE NAV TOGGLE
@@ -41,12 +45,14 @@ const navToggle = document.getElementById('navToggle');
 const railNav = document.getElementById('railNav');
 const railBottom = document.querySelector('.rail-bottom');
 
-navToggle.addEventListener('click', () => {
-  const isOpen = navToggle.getAttribute('aria-expanded') === 'true';
-  navToggle.setAttribute('aria-expanded', String(!isOpen));
-  railNav.classList.toggle('open');
-  railBottom.classList.toggle('open');
-});
+if (navToggle && railNav && railBottom) {
+  navToggle.addEventListener('click', () => {
+    const isOpen = navToggle.getAttribute('aria-expanded') === 'true';
+    navToggle.setAttribute('aria-expanded', String(!isOpen));
+    railNav.classList.toggle('open');
+    railBottom.classList.toggle('open');
+  });
+}
 
 // Close mobile nav after clicking a link
 document.querySelectorAll('.nav-link').forEach(link => {
@@ -117,21 +123,25 @@ updateScrollUI();
 // ============================================
 document.body.classList.add('reveal-ready');
 
-const revealObserver = new IntersectionObserver((entries) => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting) {
-      entry.target.classList.add('revealed');
-      revealObserver.unobserve(entry.target);
-    }
-  });
-}, {
-  rootMargin: '0px 0px -8% 0px',
-  threshold: 0.08
-});
+const revealElements = document.querySelectorAll('[data-reveal]');
 
-document.querySelectorAll('[data-reveal]').forEach(element => {
-  revealObserver.observe(element);
-});
+if ('IntersectionObserver' in window) {
+  const revealObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('revealed');
+        revealObserver.unobserve(entry.target);
+      }
+    });
+  }, {
+    rootMargin: '0px 0px -8% 0px',
+    threshold: 0.08
+  });
+
+  revealElements.forEach(element => revealObserver.observe(element));
+} else {
+  revealElements.forEach(element => element.classList.add('revealed'));
+}
 
 // ============================================
 // HERO PROJECT PREVIEW

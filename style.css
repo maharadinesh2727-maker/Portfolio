@@ -1740,6 +1740,12 @@ main {
 @media (max-width: 900px) {
   :root { --rail-width: 0px; }
 
+  .reveal-ready [data-reveal],
+  .reveal-ready [data-reveal].revealed {
+    opacity: 1;
+    transform: none;
+  }
+
   .rail {
     width: 100%;
     height: auto;
