@@ -1755,6 +1755,7 @@ main {
     width: 100%;
     height: auto;
     min-height: 68px;
+    inset: 0 0 auto;
     padding: 12px 20px;
     border-right: 0;
     border-bottom: 1px solid var(--border);
