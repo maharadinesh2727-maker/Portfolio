@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dinesh Singh Mahara — BCA Student & Web Developer</title>
+<meta name="description" content="Portfolio of Dinesh Singh Mahara, a BCA student in Nepal building web applications.">
+<meta name="theme-color" content="#0b1020">
+
+<!-- Open Graph -->
+<meta property="og:title" content="Dinesh Singh Mahara— Portfolio">
+<meta property="og:description" content="BCA student in Nepal, building web apps.">
+<meta property="og:type" content="website">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+<!-- Top bar (mobile) / Side rail (desktop) -->
+<header class="rail">
+  <div class="rail-top">
+    <a href="#hero" class="rail-mark">DM</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+
+  <nav class="rail-nav" id="railNav">
+    <a href="#hero" class="nav-link active">Introduction</a>
+    <a href="#about" class="nav-link">About</a>
+    <a href="#projects" class="nav-link">Projects</a>
+    <a href="#skills" class="nav-link">Skills</a>
+    <a href="#experience" class="nav-link">Experience</a>
+    <a href="#contact" class="nav-link">Contact</a>
+  </nav>
+
+  <div class="rail-bottom">
+    <div class="rail-status">
+      <span></span>
+      <small>Open to work</small>
+    </div>
+    <a href="./DineshCV.pdf" class="rail-resume" download="DineshCv.pdf" aria-label="Download Dinesh Mahara resume">
+      <span>
+        <small>Résumé</small>
+        <strong>Download CV</strong>
+      </span>
+      <b>↓</b>
+    </a>
+  </div>
+</header>
+
+<div class="header-actions" aria-label="Quick actions">
+  <a href="#contact" class="header-hire">
+    <span class="status-dot"></span>
+    <span>Hire me</span>
+  </a>
+  <button class="theme-toggle" id="themeToggle" aria-label="Switch color theme" title="Switch color theme">
+    <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg>
+    <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"></path></svg>
+  </button>
+</div>
+
+<main id="main-content">
+
+  <!-- HERO -->
+  <section id="hero" class="section hero">
+    <div class="hero-content">
+      <p class="hero-eyebrow reveal" style="--d:0"><span class="status-dot"></span> Available for internships · Kailali, Nepal</p>
+      <p class="hero-name reveal" style="--d:1">Dinesh Singh Mahara</p>
+      <h1 class="hero-title reveal" style="--d:2">
+        <span class="headline-line"><span>I build useful web products</span></span>
+        <span class="headline-line"><span>that feel <em>simple to use.</em></span></span>
+      </h1>
+      <p class="hero-sub reveal" style="--d:3">
+        BCA student and web/App developer focused on responsive interfaces,
+        practical features, and clean user experiences.
+      </p>
+      <div class="hero-actions reveal" style="--d:4">
+        <a href="#projects" class="btn btn-primary">View my projects</a>
+        <a href="#contact" class="btn btn-ghost">Hire / Contact me</a>
+      </div>
+      <div class="hero-metrics reveal" style="--d:5" aria-label="Portfolio highlights">
+        <div><strong>4</strong><span>Projects built</span></div>
+        <div><strong>BCA</strong><span>Undergraduate</span></div>
+        <div><strong>2027</strong><span>Available now</span></div>
+      </div>
+    </div>
+    <div class="hero-portrait reveal" style="--d:2">
+      <div class="portrait-frame">
+        <img class="portrait-person" src="dinesh1.jpg" alt="Portrait of Dinesh Singh Mahara">
+        <img class="portrait-project" src="dinesh2.jpg" alt="" data-project-image>
+        <img class="portrait-project" src="dinesh.jpg" alt="" data-project-image>
+        <img class="portrait-project" src="dinesh3.jpg" alt="" data-project-image>
+        <img class="portrait-project" src="dinesh4.jpg" alt="" data-project-image>
+        <div class="portrait-cursor" aria-hidden="true"></div>
+      </div>
+      <div class="portrait-label">
+        <span>Role</span>
+        <strong>Web/App Developer</strong>
+      </div>
+      <div class="portrait-orbit orbit-one" aria-hidden="true"></div>
+      <div class="portrait-orbit orbit-two" aria-hidden="true"></div>
+    </div>
+    
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section" data-reveal>
+    <h2 class="section-title"><span class="num">01</span> About</h2>
+    <div class="about-grid">
+      <div class="about-card">
+        <span class="about-index">01 / 05</span>
+        <p class="about-kicker">A little about me</p>
+        <h3>I turn ideas into <em>simple, useful</em> digital experiences.</h3>
+        <div class="about-text">
+          <p>
+            I’m a BCA student at
+            <a href="https://www.fwu.edu.np/" target="_blank" rel="noopener">FarWestern University</a>
+            with a strong interest in web development and building practical digital products.
+          </p>
+          <p>
+            I enjoy creating responsive, accessible websites and learning new technologies
+            through real projects. I’m currently looking for an internship or junior role
+            where I can contribute, grow, and work with a professional team.
+          </p>
+        </div>
+        <a href="#projects" class="about-link">Explore my work <span>↘</span></a>
+      </div>
+      <aside class="about-aside" aria-label="Personal details">
+        <div class="about-availability">
+          <span class="status-dot"></span>
+          <div>
+            <small>Current status</small>
+            <strong>Open to opportunities</strong>
+          </div>
+        </div>
+        <dl class="about-facts">
+          <div><dt>01</dt><dd><small>Based in</small><strong>Mahendranagar, Nepal</strong></dd></div>
+          <div><dt>02</dt><dd><small>Studying</small><strong>BCA · 3rd Semester</strong></dd></div>
+          <div><dt>03</dt><dd><small>Focus</small><strong>Web &amp; App Development</strong></dd></div>
+          <div><dt>04</dt><dd><small>Looking for</small><strong>Internship / Junior role</strong></dd></div>
+        </dl>
+      </aside>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section" data-reveal>
+    <h2 class="section-title"><span class="num">02</span> Projects</h2>
+    <p class="section-lead">A few things I've built and shipped, not just prototyped.</p>
+
+    <div class="project-list">
+
+      <article class="project" data-reveal>
+        <div class="project-media">
+         <a href="https://dokan-marketplace.onrender.com/" target="_blank" rel="noopener">
+            <img src="dokan.png" alt="Screenshot of the Dokan marketplace website">
+            <span class="project-preview-label">Featured project</span>
+          </a>
+        </div>
+        <div class="project-body">
+          <span class="project-index">01</span>
+          <h3>Ecommerce Website-Dokan</h3>
+          <p class="project-role">Solo project · First year Web coursework, extended for real use</p>
+          <p>
+                      DOKAN is a multi-vendor e-commerce marketplace where sellers can
+                      manage products and sales, customers can browse and place orders,
+                      and administrators can monitor marketplace activity and commission
+                      settings.
+                    </p>
+          <ul class="project-stack">
+            <li>HTML</li><li>MongoDB</li><li>JavaScript</li><li>CSS</li>
+          </ul>
+          <div class="project-links">
+            <a href="https://dokan-marketplace.onrender.com/" target="_blank" rel="noopener">Live demo ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project" data-reveal>
+        <div class="project-media">
+          <a href="https://kaam-orcin-alpha.vercel.app/" target="_blank" rel="noopener">
+            <img src="todo.png" alt="Screenshot of the ToDo app">
+          </a>
+        </div>
+        <div class="project-body">
+          <span class="project-index">02</span>
+          <h3>Kaam — ToDo App</h3>
+          <p class="project-role">Solo project · Side project</p>
+          <p>
+            To help me keep track of my daily tasks, I built a simple ToDo app with user authentication and a MongoDB backend. It allows users to create, edit, and delete tasks, and mark them as complete. The app is responsive and works well on both desktop and mobile devices.
+          </p>
+          <ul class="project-stack">
+            <li>JavaScript</li><li>Node.js</li><li>MongoDB</li>
+          </ul>
+          <div class="project-links">
+            <a href="https://kaam-orcin-alpha.vercel.app/" target="_blank" rel="noopener">Live demo ↗</a>
+            <a href="https://github.com/maharadinesh2727-maker/Kaam-ToDo" target="_blank" rel="noopener">Source ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project" data-reveal>
+        <div class="project-media">
+          <img src="calc.png" alt="Screenshot of the calculator app">
+        </div>
+        <div class="project-body">
+          <span class="project-index">03</span>
+          <h3>Calculator App</h3>
+          <p class="project-role">Solo project · Side project</p>
+          <p>
+           A responsive browser calculator for everyday arithmetic operations.
+           It uses clear input states and keyboard-friendly controls to keep
+           basic calculations fast and easy.
+          </p>
+          <ul class="project-stack">
+            <li>HTML</li><li>CSS</li><li>JavaScript</li>
+          </ul>
+          <div class="project-links">
+          </div>
+        </div>
+      </article>
+
+      <article class="project" data-reveal>
+        <div class="project-media">
+          <a href="https://maharadinesh2727-maker.github.io/Mausam-Weather/" target="_blank" rel="noopener">
+            <img src="weather.png" alt="Screenshot of the weather dashboard">
+          </a>
+        </div>
+        <div class="project-body">
+          <span class="project-index">04</span>
+          <h3>Mausam — Weather Dashboard</h3>
+          <p class="project-role">Solo project · Learning project</p>
+          <p>
+            My first project consuming a real third-party API. Shows current
+            conditions and a 5-day outlook for any city in Nepal, with results
+            cached locally so it doesn't hammer the API on every reload. Simple
+            on purpose — this one was about getting fetch, async/await, and
+            error states right.
+          </p>
+          <ul class="project-stack">
+            <li>HTML</li><li>CSS</li><li>Vanilla JS</li><li>OpenWeather API</li>
+          </ul>
+          <div class="project-links">
+            <a href="https://maharadinesh2727-maker.github.io/Mausam-Weather/" target="_blank" rel="noopener">Live demo ↗</a>
+            <a href="https://github.com/maharadinesh2727/Mausam-Weather" target="_blank" rel="noopener">Source ↗</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section" data-reveal>
+    <h2 class="section-title"><span class="num">03</span> Skills</h2>
+    <div class="skills-grid">
+      <div class="skill-group">
+        <span class="skill-icon">01</span>
+        <div class="skill-heading">
+          <h3>Languages</h3>
+          <span>Core</span>
+        </div>
+        <div class="skill-tags">
+          <span>JavaScript</span><span>Python</span><span>C</span><span>Java</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <span class="skill-icon">02</span>
+        <div class="skill-heading">
+          <h3>Web Development</h3>
+          <span>Primary</span>
+        </div>
+        <div class="skill-tags">
+          <span>HTML</span><span>CSS</span><span>Node.js</span><span>Express</span><span>REST APIs</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <span class="skill-icon">03</span>
+        <div class="skill-heading">
+          <h3>Databases</h3>
+          <span>Applied</span>
+        </div>
+        <div class="skill-tags">
+          <span>MySQL</span><span>MongoDB</span><span>Data modeling</span><span>Normalization</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <span class="skill-icon">04</span>
+        <div class="skill-heading">
+          <h3>Tools &amp; Workflow</h3>
+          <span>Working</span>
+        </div>
+        <div class="skill-tags">
+          <span>Git</span><span>GitHub</span><span>VS Code</span><span>Linux</span><span>Figma</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" class="section" data-reveal>
+    <h2 class="section-title"><span class="num">04</span> Experience</h2>
+    <div class="experience-list">
+      <article class="experience-card experience-current">
+        <div class="experience-year">
+          <span class="experience-dot"></span>
+          <small>2026 — Present</small>
+        </div>
+        <div class="experience-content">
+          <div class="experience-heading">
+            <div>
+              <p class="experience-type">Independent work</p>
+              <h3>Freelance Web Developer</h3>
+            </div>
+            <span class="experience-status">Current</span>
+          </div>
+          <p>
+            Building and maintaining practical websites for local businesses,
+            combining responsive layouts, clear user experiences, and
+            maintainable front-end code.
+          </p>
+          <ul class="experience-tags" aria-label="Freelance skills">
+            <li>WordPress</li>
+            <li>HTML &amp; CSS</li>
+            <li>JavaScript</li>
+            <li>Client projects</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="experience-card">
+        <div class="experience-year">
+          <span class="experience-dot"></span>
+          <small>2025 — Present</small>
+        </div>
+        <div class="experience-content">
+          <div class="experience-heading">
+            <div>
+              <p class="experience-type">Higher education</p>
+              <h3>Bachelor of Computer Applications</h3>
+            </div>
+            <span class="experience-status education">In progress</span>
+          </div>
+          <p>
+            FarWestern University, Mahendranagar. Studying programming,
+            databases, data structures, software engineering, and computer
+            networks alongside practical web development.
+          </p>
+          <ul class="experience-tags" aria-label="BCA subjects">
+            <li>Python</li>
+            <li>Java</li>
+            <li>DBMS</li>
+            <li>DSA</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section contact-section" data-reveal>
+    <div class="contact-panel">
+      <div class="contact-main">
+        <p class="contact-kicker"><span class="status-dot"></span> Available for opportunities</p>
+        <h2>Have a project or<br>an opportunity?</h2>
+        <p class="contact-copy">
+          I’m open to internships, junior developer roles, and freelance web
+          projects. Let’s discuss how I can contribute to your team.
+        </p>
+        <a href="https://www.linkedin.com/in/dinesh-singh-mahara-6377a939a/"
+           target="_blank"
+           rel="noopener"
+           class="contact-primary">
+          <span>Start a conversation</span>
+          <span class="contact-arrow">↗</span>
+        </a>
+      </div>
+
+      <div class="contact-sidebar">
+        <div class="contact-detail">
+          <span>Based in</span>
+          <strong>Kailali, Nepal</strong>
+        </div>
+        <div class="contact-detail">
+          <span>Response time</span>
+          <strong>Within 24 hours</strong>
+        </div>
+
+        <nav class="contact-links" aria-label="Professional and social links">
+          <a href="https://www.linkedin.com/in/dinesh-singh-mahara-6377a939a/" target="_blank" rel="noopener">
+            <span>LinkedIn</span><b>↗</b>
+          </a>
+          <a href="https://github.com/maharadinesh2727-maker" target="_blank" rel="noopener">
+            <span>GitHub</span><b>↗</b>
+          </a>
+          <a href="./DineshCV.pdf" target="_blank">
+            <span>View résumé</span><b>↗</b>
+          </a>
+          <a href="./DineshCV.pdf" download="DineshCV.pdf">
+            <span>Download résumé</span><b>↓</b>
+          </a>
+        </nav>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-main">
+      <div class="footer-brand">
+        <a href="#hero" class="footer-mark">DM</a>
+        <div>
+          <strong>Dinesh Singh Mahara</strong>
+          <span>Web Developer · Nepal</span>
+        </div>
+      </div>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="footer-social">
+        <a href="https://github.com/maharadinesh2727-maker" target="_blank" rel="noopener">GitHub ↗</a>
+        <a href="https://www.linkedin.com/in/dinesh-singh-mahara-6377a939a/" target="_blank" rel="noopener">LinkedIn ↗</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Dinesh Singh Mahara. All rights reserved.</p>
+      <p>Designed &amp; built with HTML, CSS &amp; JavaScript.</p>
+    </div>
+  </footer>
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top">↑</button>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
